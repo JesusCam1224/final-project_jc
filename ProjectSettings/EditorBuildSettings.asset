@@ -1,0 +1,14 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/LivingRoomTicTacToe.unity
+    guid: b8051f11af6c4b74d9ff6493ed5d5b62
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 09385b671e902a9469570d7b5d2defbc, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d6369cb1abc37034dbfc32685c6c7d4a, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 554d2ee04a1d41c4cbac9eb41c417c77, type: 2}
